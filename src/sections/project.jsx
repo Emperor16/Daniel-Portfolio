@@ -18,10 +18,10 @@ const projects = [
     github: "https://github.com/Emperor16/lms-dashboard",
   },
   {
-    title: "E-Commerce Platform",
+    title: " AI SaaS landing page - EdgeAI",
     category: "Digital Commerce",
     description:
-      "A full-featured shopping platform designed around intuitive product discovery, secure payments, and a smooth purchasing experience.",
+      "A responsive, dark-mode SaaS landing page built to showcase AI workflow automation and enterprise analytics.",
     image: "/project2.webp",
     link: "#",
     tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind CSS"],
