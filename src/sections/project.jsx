@@ -32,7 +32,7 @@ const projects = [
     category: "Team Productivity",
     description:
       "A collaborative task management experience that helps teams organize responsibilities, track progress, and keep shared work moving forward.",
-    image: "/project3.webp",
+    image: "/project3.jpg",
     link: "#",
     tags: ["Flutter", "Firebase", "Material UI", "Redux"],
     github: "https://github.com/Emperor16/task-manager",
