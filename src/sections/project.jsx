@@ -34,7 +34,7 @@ const projects = [
       "A collaborative task management experience that helps teams organize responsibilities, track progress, and keep shared work moving forward.",
     image: "/project3.webp",
     link: "#",
-    tags: ["React", "Firebase", "Material UI", "Redux"],
+    tags: ["Flutter", "Firebase", "Material UI", "Redux"],
     github: "https://github.com/Emperor16/task-manager",
   },
   {
