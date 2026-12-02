@@ -8,8 +8,8 @@ import { Reveal } from "../components/reveal";
 
 const projects = [
   {
-    title: "LMS Dashboard",
-    category: "Learning Management System",
+    title: "Crypto Tracker — Dashboard Redesign & Rebuild",
+    category: "Finance",
     description:
       "A comprehensive dashboard that helps educators manage learning content, monitor student activity, and organize essential academic workflows from one interface.",
     image: "/project1.webp",
