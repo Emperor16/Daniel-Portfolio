@@ -11,7 +11,7 @@ const projects = [
     title: "Crypto Tracker — Dashboard Redesign & Rebuild",
     category: "Finance",
     description:
-      "A comprehensive dashboard that helps educators manage learning content, monitor student activity, and organize essential academic workflows from one interface.",
+      "A modern, dark-mode cryptocurrency market dashboard built to track live prices, market capitalization, 24-hour trading volumes, and asset rankings. Design inspired by Mahan",
     image: "/project1.webp",
     link: "#",
     tags: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
