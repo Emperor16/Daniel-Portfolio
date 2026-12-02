@@ -267,7 +267,7 @@ export const Hero = () => {
             >
               <div className="rounded-2xl border border-border bg-background/95 px-5 py-4 shadow-[0_18px_45px_rgba(59,33,94,0.14)] backdrop-blur-md">
                 <div className="text-3xl font-bold tracking-tight text-primary">
-                  5+
+                  3+
                 </div>
 
                 <div className="mt-0.5 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
