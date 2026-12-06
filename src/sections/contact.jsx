@@ -273,15 +273,7 @@ export const Contact = () => {
                     name="message"
                     rows={5}
                     className="
-                      w-full
-                      resize-none
-                      rounded-xl
-                      border border-border
-                      bg-secondary/40
-                      px-4 py-3.5
-                      text-foreground
-                      outline-none
-                      transition
+                      w-full resize-none rounded-x border border-border bg-secondary/40  px-4 py-3.5  text-foreground outline-none transition
                       duration-300
                       placeholder:text-muted-foreground/60
                       hover:border-primary/20
