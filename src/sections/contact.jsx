@@ -268,8 +268,7 @@ export const Contact = () => {
                       })
                     }
                     required
-                    placeholder="Tell me about your idea, project or opportunity..."
-                    id="message"
+                    placeholder="Tell me about your idea, project or opportunity..." id="message"
                     name="message"
                     rows={5}
                     className="
