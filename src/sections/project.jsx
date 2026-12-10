@@ -8,20 +8,20 @@ import { Reveal } from "../components/reveal";
 
 const projects = [
   {
-    title: "LMS Dashboard",
-    category: "Learning Management System",
+    title: "Crypto Tracker — Dashboard Redesign & Rebuild",
+    category: "Finance",
     description:
-      "A comprehensive dashboard that helps educators manage learning content, monitor student activity, and organize essential academic workflows from one interface.",
+      "A modern, dark-mode cryptocurrency market dashboard built to track live prices, market capitalization, 24-hour trading volumes, and asset rankings. Design inspired by Mahan",
     image: "/project1.webp",
     link: "#",
     tags: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
     github: "https://github.com/Emperor16/lms-dashboard",
   },
   {
-    title: "E-Commerce Platform",
+    title: " AI SaaS landing page - EdgeAI",
     category: "Digital Commerce",
     description:
-      "A full-featured shopping platform designed around intuitive product discovery, secure payments, and a smooth purchasing experience.",
+      "A responsive, dark-mode SaaS landing page built to showcase AI workflow automation and enterprise analytics.",
     image: "/project2.webp",
     link: "#",
     tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind CSS"],
@@ -32,9 +32,9 @@ const projects = [
     category: "Team Productivity",
     description:
       "A collaborative task management experience that helps teams organize responsibilities, track progress, and keep shared work moving forward.",
-    image: "/project3.webp",
+    image: "/project3.jpg",
     link: "#",
-    tags: ["React", "Firebase", "Material UI", "Redux"],
+    tags: ["Flutter", "Firebase", "Material UI", "Redux"],
     github: "https://github.com/Emperor16/task-manager",
   },
   {
